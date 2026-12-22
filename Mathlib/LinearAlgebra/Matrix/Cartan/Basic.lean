@@ -37,7 +37,7 @@ and shows that two distinct indices of such a matrix are joined by at most a tri
 
 ### Classical types
 
-* `CartanMatrix.A` : The Cartan matrix of type Aₙ₋₁ (corresponding to sl(n))
+* `CartanMatrix.A` : The Cartan matrix of type Aₙ (corresponding to sl(n+1))
 * `CartanMatrix.B` : The Cartan matrix of type Bₙ (corresponding to so(2n+1))
 * `CartanMatrix.C` : The Cartan matrix of type Cₙ (corresponding to sp(2n))
 * `CartanMatrix.D` : The Cartan matrix of type Dₙ (corresponding to so(2n))
@@ -142,7 +142,7 @@ def G₂ : Matrix (Fin 2) (Fin 2) ℤ :=
 
 /-! ### Classical Cartan matrices -/
 
-/-- The Cartan matrix of type Aₙ₋₁ (rank n-1, corresponding to sl(n)). -/
+/-- The Cartan matrix of type Aₙ (rank n, corresponding to sl(n+1)). -/
 def A (n : ℕ) : Matrix (Fin n) (Fin n) ℤ :=
   Matrix.of fun i j =>
     if i = j then 2

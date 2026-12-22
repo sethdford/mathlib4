@@ -29,7 +29,7 @@ namespace Algebra
 
 variable {R S : Type*} [CommRing R] [CommRing S] [Algebra R S]
 
-/-- `S` is a weakly-étale `R`-algebra if both `R → S` and `S ⊗[R] S → R` are flat.
+/-- `S` is a weakly-étale `R`-algebra if both `R → S` and `S ⊗[R] S → S` are flat.
 This is also called absolutely flat. -/
 @[stacks 092B, mk_iff]
 class WeaklyEtale (R S : Type*) [CommRing R] [CommRing S] [Algebra R S] where

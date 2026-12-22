@@ -117,7 +117,7 @@ instance [P.IsClosedUnderKernels] [HasKernels C] : HasKernels P.FullSubcategory 
     hasLimit_of_created _ P.ι
 
 /-- A property of objects satisfies `P.IsClosedUnderCokernels` if whenever `X` and `Y`
-satisfy `P`, all kernels of morphisms from `X` to `Y` satisfy `P`. -/
+satisfy `P`, all cokernels of morphisms from `X` to `Y` satisfy `P`. -/
 @[mk_iff]
 class IsClosedUnderCokernels : Prop where
   cokernels_le : (MorphismProperty.ofObjectProperty P P).cokernels ≤ P
